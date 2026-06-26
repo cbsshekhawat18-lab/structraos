@@ -1,0 +1,10 @@
+import apiClient from './client'
+
+export const notificationsApi = {
+  list:        (params) => apiClient.get('/notifications/', { params }),
+  create:      (data)   => apiClient.post('/notifications/', data),
+  remove:      (id)     => apiClient.delete(`/notifications/${id}/`),
+  markRead:    (id)     => apiClient.post(`/notifications/${id}/mark_read/`),
+  markUnread:  (id)     => apiClient.post(`/notifications/${id}/mark_unread/`),
+  markAllRead: ()       => apiClient.post('/notifications/mark_all_read/'),
+}

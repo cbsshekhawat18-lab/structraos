@@ -1,0 +1,15 @@
+# StructraOS — Construction Management Platform
+# https://gigaikripaservices.com/
+
+# The application itself is authenticated; only public marketing/landing
+# surfaces should be indexed. Adjust the rules below to match your deployment.
+
+User-agent: *
+Allow: /$
+Allow: /login
+Disallow: /admin/
+Disallow: /staff/
+Disallow: /client/
+Disallow: /api/
+
+Sitemap: https://structraos.com/sitemap.xml

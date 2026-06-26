@@ -1,0 +1,13 @@
+{
+  "name": "StructraOS — Build Smarter. Manage Better.",
+  "short_name": "StructraOS",
+  "description": "StructraOS is a construction management platform for quoting house plans, pricing line items, material selections, upgrades, and client submissions.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#28303D",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
