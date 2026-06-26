@@ -198,7 +198,9 @@ Authentication uses JWT (SimpleJWT): obtain a token at `/api/v1/auth/`, then sen
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT License](LICENSE) — **free to use, modify, and ship**, for personal or commercial projects. No strings attached.
+
+> ⭐ **All I ask: if StructraOS helps you, give the repo a star.** That's the only "payment" — it helps others find the project and keeps it growing.
 
 **StructraOS** — built by **Chandrabhan Shekhawat** · [Gigai Kripa Services](https://gigaikripaservices.com/)
 Copyright © 2026 Chandrabhan Shekhawat / Gigai Kripa Services.
